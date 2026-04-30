@@ -12,16 +12,16 @@ Auditoría interna (29-abr-2026) detectó ~$100 USD/mes de consumo de API tokens
 
 | # | Mejora | Categoría | Prioridad | Issue upstream |
 |---|---|---|---|---|
-| 1 | LiteLLM forcing — env passthrough opcional para que los agentes hijos hereden `ANTHROPIC_BASE_URL` / `OPENAI_BASE_URL` del proxy LiteLLM (failover, caching, budget central). | Coste | P0 | [#TBD](#) |
-| 2 | Cap por sesión — `max_tokens_per_session`, `max_usd_per_session` con kill automático y warning previo. | Coste | P0 | [#TBD](#) |
-| 3 | Tags Langfuse — etiquetado automático `cmux:<project>:<task-id>` por sesión para observabilidad multi-proyecto en Langfuse. | Observabilidad | P1 | [#TBD](#) |
-| 4 | GC de worktrees — recoger worktrees huérfanos cuando la sesión muere o no toca disco en N horas. | Lifecycle | P1 | [#TBD](#) |
-| 5 | Snapshot de sesiones abandonadas — rama temporal `cmux/abandoned/<ts>` antes de matar para recuperación. | Lifecycle | P1 | [#TBD](#) |
-| 6 | Reattach — sesiones sobreviven al crash del daemon, vuelven a aparecer al reiniciar. | Lifecycle | P1 | [#TBD](#) |
-| 7 | File-lock broker — detectar solapamiento de paths entre worktrees paralelos y avisar/serializar. | Coordinación | P2 | [#TBD](#) |
-| 8 | Shared scratchpad — KV/sqlite común entre sesiones del mismo proyecto para deduplicar investigación. | Coordinación | P2 | [#TBD](#) |
-| 9 | Hooks bidireccionales — webhooks/SSE en `SessionStart`/`SessionStop`/`MessageSent` para que orquestadores externos reaccionen sin polling. | Integración | P1 | [#TBD](#) |
-| 10 | Router de modelos por tarea — `model_policy` declarativo (`.cmux.yaml`) por proyecto con tiers (trivial→Haiku, arch→Sonnet/Opus). | Coste | P1 | [#TBD](#) |
+| 1 | LiteLLM forcing — env passthrough opcional para que los agentes hijos hereden `ANTHROPIC_BASE_URL` / `OPENAI_BASE_URL` del proxy LiteLLM (failover, caching, budget central). | Coste | P0 | [#3317](https://github.com/manaflow-ai/cmux/issues/3317) |
+| 2 | Cap por sesión — `max_tokens_per_session`, `max_usd_per_session` con kill automático y warning previo. | Coste | P0 | [#3318](https://github.com/manaflow-ai/cmux/issues/3318) |
+| 3 | Tags Langfuse — etiquetado automático `cmux:<project>:<task-id>` por sesión para observabilidad multi-proyecto en Langfuse. | Observabilidad | P1 | [#3319](https://github.com/manaflow-ai/cmux/issues/3319) |
+| 4 | GC de worktrees — recoger worktrees huérfanos cuando la sesión muere o no toca disco en N horas. | Lifecycle | P1 | [#3320](https://github.com/manaflow-ai/cmux/issues/3320) |
+| 5 | Snapshot de sesiones abandonadas — rama temporal `cmux/abandoned/<ts>` antes de matar para recuperación. | Lifecycle | P1 | [#3321](https://github.com/manaflow-ai/cmux/issues/3321) |
+| 6 | Reattach — sesiones sobreviven al crash del daemon, vuelven a aparecer al reiniciar. | Lifecycle | P1 | [#3322](https://github.com/manaflow-ai/cmux/issues/3322) |
+| 7 | File-lock broker — detectar solapamiento de paths entre worktrees paralelos y avisar/serializar. | Coordinación | P2 | [#3323](https://github.com/manaflow-ai/cmux/issues/3323) |
+| 8 | Shared scratchpad — KV/sqlite común entre sesiones del mismo proyecto para deduplicar investigación. | Coordinación | P2 | [#3324](https://github.com/manaflow-ai/cmux/issues/3324) |
+| 9 | Hooks bidireccionales — webhooks/SSE en `SessionStart`/`SessionStop`/`MessageSent` para que orquestadores externos reaccionen sin polling. | Integración | P1 | [#3325](https://github.com/manaflow-ai/cmux/issues/3325) |
+| 10 | Router de modelos por tarea — `model_policy` declarativo (`.cmux.yaml`) por proyecto con tiers (trivial→Haiku, arch→Sonnet/Opus). | Coste | P1 | [#3326](https://github.com/manaflow-ai/cmux/issues/3326) |
 
 ## Issues upstream relacionados (audit 29-abr-2026)
 
